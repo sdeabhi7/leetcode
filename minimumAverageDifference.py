@@ -15,4 +15,5 @@ def minimumAverageDifference(nums):
             value = i
     return value
 
+
 print(minimumAverageDifference([2,5,3,9,5,3]))

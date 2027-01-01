@@ -18,4 +18,4 @@ def kthDistinct(arr, k):
                 return h
     return ''
 
-print(kthDistinct(["b","a","c","a"], 2))
+print(kthDistinct(['d','b','c','b','c','a'], 2))
